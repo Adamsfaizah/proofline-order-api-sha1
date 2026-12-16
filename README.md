@@ -2,6 +2,7 @@
 
 A small FastAPI service for managing customer orders. This synthetic project is intended for evaluating Proofline's GitHub pull-request review workflow. It is not production-ready and has not been deployed.
 
+
 ## Features
 - Create, retrieve, list, and cancel customer orders.
 - SQLAlchemy persistence with SQLite locally or PostgreSQL when `DATABASE_URL` is set.
